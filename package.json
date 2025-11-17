@@ -1,6 +1,7 @@
 {
     "name": "@gtn1024/hydrooj-submission-diff",
-    "version": "0.0.2",
+    "version": "0.0.3",
+    "repository": "https://github.com/gtn1024/hydrooj-submission-diff.git",
     "dependencies": {
         "diff": "8.0.2",
         "diff2html": "3.4.52"
