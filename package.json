@@ -1,0 +1,8 @@
+{
+    "name": "@gtn1024/hydrooj-submission-diff",
+    "version": "0.0.1",
+    "dependencies": {
+        "diff": "8.0.2",
+        "diff2html": "3.4.52"
+    }
+}
