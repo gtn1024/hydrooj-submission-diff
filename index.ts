@@ -15,6 +15,7 @@ class RecordDiffHandler extends Handler {
             _id: {
                 $lt: this.rdoc._id,
             },
+            uid: this.rdoc.uid,
             pid: this.rdoc.pid,
             contest: this.rdoc.contest || { $exists: false },
         };
